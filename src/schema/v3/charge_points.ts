@@ -52,7 +52,7 @@ export interface EvnexChargePointConnector {
   connectorId: string;
   ocppCode: string; // CHARGING
   updatedDate: Date;
-  meter: EvnexChargePointConnectorMeter;
+  meter: EvnexChargePointConnectorMeter | null;
   maxVoltage: number;
   maxAmperage: number;
 }

@@ -94,7 +94,7 @@ export interface EvnexChargePointConnector {
   ocppStatus: string;
   status: string; // OCCUPIED, CHARGING
   ocppCode: string; // CHARGING
-  meter: EvnexChargePointConnectorMeter;
+  meter: EvnexChargePointConnectorMeter | null;
 }
 
 export interface EvnexChargePointDetails {
