@@ -19,7 +19,7 @@
   },
   "devDependencies": {
     "@types/bun": "latest",
-    "typescript": "^5"
+    "typescript": "^6"
   },
   "dependencies": {
     "@aws-sdk/client-cognito-identity-provider": "^3.1000.0",
